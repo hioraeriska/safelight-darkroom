@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAFELIGHT — The Darkroom Escape</title>
+<style>
+  html,body{margin:0;padding:0;background:#12060a;height:100%;overflow:hidden}
+  #stage{display:flex;align-items:center;justify-content:center;height:100vh;background:radial-gradient(ellipse at 50% 40%,#2a0d16 0%,#12060a 70%)}
+  canvas{width:min(100vw,177.78vh);height:auto;display:block;cursor:pointer;box-shadow:0 30px 90px rgba(0,0,0,.8)}
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="room" width="1280" height="720"></canvas></div>
+<script src="src/config.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/state.js"></script>
+<script src="src/room.js"></script>
+<script src="src/puzzles.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
